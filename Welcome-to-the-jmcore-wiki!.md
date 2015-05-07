@@ -1,7 +1,7 @@
 
 Getting started
 ---------------
-This Wiki page contains information for getting setup and developing and also creating a template for a new project implementation using the page object pattern (with examples).
+This Wiki contains information for getting setup and developing and also creating a template for a new project implementation using the page object pattern (with examples).
 
 
 Contributing
@@ -13,7 +13,7 @@ You must set your IDE to use:
 * No wildcard imports, i.e. use Ctrl+Shift+O to organise your imports
 * Curly brace on same line as block
 
-Do not make your changes on the Git `master` branch. If you want to make a change you will need to create a branch from `develop` and then merge the changes after you're done.  
+Do not make your changes on the Git `master` branch. If you want to make a change you will need to create a branch from `develop` and then submit a pull request after you're done.  
 
 
 Prerequisites
@@ -43,7 +43,7 @@ The following software can optionally be installed in no specific order:
 
 	1. Git Bash
 
-The following software must be installed in the specified order:
+The following software should be installed in the specified order:
 
 	1.	Java 7 jdk
 	2.	Maven 3
