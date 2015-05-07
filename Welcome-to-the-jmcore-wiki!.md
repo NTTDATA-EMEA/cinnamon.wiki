@@ -1,5 +1,3 @@
-Welcome to the jmcore wiki!
----------------
 This project provides the libraries that are utilised by the jmcore.  
 
 Getting started
