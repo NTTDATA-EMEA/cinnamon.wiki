@@ -1,0 +1,29 @@
+# Use the Maven Archetype to create a new project template.
+1. Checkout master branch of jMCore
+2. Build the project:
+ `mvn clean install`
+3. Switch to a new project folder and run: `mvn archetype:generate
+-DarchetypeGroupId=io.magentys -DarchetypeArtifactId=jmcore-archetype`
+4. Enter Archetype property values:
+
+* Define value for property 'groupId': : eg. `org.apache.maven`
+
+  >**groupId** will identify your project uniquely across all projects, so we need to enforce a naming schema. It has to follow the package name rules, what means that has to be at least as a domain name you control, and you can create as many subgroups as you want. eg. org.apache.maven, org.apache.commons. A good way to determine the granularity of the groupId is to use the project structure. That is, if the current project is a multiple module project, it should append a new identifier to the parent's groupId. eg. org.apache.maven, org.apache.maven.plugins, org.apache.maven.reporting
+
+* Define value for property 'artifactId': : eg. `maven-automation`
+
+  >**artifactId** is the name of the jar without version. If you created it then you can choose whatever name you want with lowercase letters and no strange symbols. If it's a third party jar you have to take the name of the jar as it's distributed.
+eg. maven, commons-math
+
+
+* Define value for property 'version': : eg. `1.0-SNAPSHOT`
+
+  >**version** if you distribute it then you can choose any typical version with numbers and dots (1.0, 1.1, 1.0.1, ...). Don't use dates as they are usually associated with SNAPSHOT (nightly) builds. If it's a third party artifact, you have to use their version number whatever it is, and as strange as it can look.
+eg. 2.0, 2.0.1, 1.3.1
+
+* Define value for property 'package': : eg. `org.apache.maven`
+  > **package** TO BE COMPLETED
+
+* Confirm properties configuration: eg. `Y`
+
+Your done! The project should now be created in the current folder
