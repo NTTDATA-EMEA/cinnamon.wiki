@@ -7,6 +7,7 @@ _by, locatorKey, tagDescription_
 ### Return Type: 
 _PageElementCollection_
 
+### Examples:
 [all](https://github.com/MagenTys/jmcore/wiki/all)
 
 element
