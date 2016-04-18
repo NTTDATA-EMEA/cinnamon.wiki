@@ -1,4 +1,4 @@
-[all] https://github.com/MagenTys/jmcore/wiki/all
+[all](https://github.com/MagenTys/jmcore/wiki/all)
 element
 getElement 
 perform
