@@ -1,5 +1,14 @@
+### Description:
+_TODO_
 
-pageEelement..element(By by)
+### Arguments: 
+_by, locatorKey, tagDescription_
+
+### Return Type: 
+_TODO_
+
+
+pageEelement.element(By by)
 
 pageEelement.element(String locatorKey)
 
