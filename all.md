@@ -1,3 +1,14 @@
+### Description:
+_Returns a collection of elements within a pageElement object which match the specified locating mechanism._
+
+### Arguments: 
+_by, locatorKey, tagDescription_
+
+### Return Type: 
+_PageElementCollection_
+
+
+
 ## pageEelement.all(By by)
 
 ### Examples:
