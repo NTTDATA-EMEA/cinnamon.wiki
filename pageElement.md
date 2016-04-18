@@ -1,4 +1,14 @@
+### Description:
+_Returns a collection of elements within a pageElement object which match the specified locating mechanism._
+
+### Arguments: 
+_by, locatorKey, tagDescription_
+
+### Return Type: 
+_PageElementCollection_
+
 [all](https://github.com/MagenTys/jmcore/wiki/all)
+
 element
 getElement 
 perform
