@@ -1,1 +1,1 @@
-Welcome to the jmcore wiki!
+Welcome to the cinnamon wiki!
