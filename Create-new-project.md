@@ -2,7 +2,7 @@
 1. Checkout master branch of jMCore
 2. Build the project:
  `mvn clean install`
-3. Switch to a new project folder and run: `mvn archetype:generate
+3. Switch to the parent folder of the new project to create and run: `mvn archetype:generate
 -DarchetypeGroupId=io.magentys -DarchetypeArtifactId=jmcore-archetype`
 4. Enter Archetype property values:
 
