@@ -43,5 +43,3 @@ The following object identifiers or locators are supported _id, name, css, path_
 >     xpath:
 >       home-page.my-header: '/html/body/div[1]'
 
-
-findByKey annotation
