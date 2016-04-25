@@ -1,0 +1,1 @@
+actions().scrollIntoView().on(mainMenu);
