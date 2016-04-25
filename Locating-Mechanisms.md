@@ -1,6 +1,8 @@
-Locator yaml files.
-Locator yaml files store the location of the web page elements to be used within your tests.
-The following object identifiers or locators are supported. id, name, css, path. 
+## Locator yaml files.
+
+Locator yaml files store the location of the web page elements to be used within your tests. Locator yaml files are stored within your /conf folder.
+
+The following object identifiers or locators are supported _id, name, css, path_, and should be used in that order of precedence whenever possible
 
 ## Examples:
 ### id 
