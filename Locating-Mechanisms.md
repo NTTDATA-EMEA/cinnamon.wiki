@@ -28,7 +28,9 @@ The following object identifiers or locators are supported. id, name, css, path.
 >     <div class="header"></div>
 >
 >     locator file entry: 
->     home-page.my-header: '.header'
+>
+>     css:
+>       home-page.my-header: '.header'
 
 ### xpath:
 >     with html:
@@ -37,7 +39,9 @@ The following object identifiers or locators are supported. id, name, css, path.
 >     </body>
 >
 >     locator file entry: 
->     home-page.my-header: '/html/body/div[1]'
+>
+>     xpath:
+>       home-page.my-header: '/html/body/div[1]'
 
 
 findByKey annotation
