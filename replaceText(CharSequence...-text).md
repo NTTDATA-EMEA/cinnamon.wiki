@@ -1,0 +1,1 @@
+actions().replaceText("myText").on(mainMenu);
