@@ -1,3 +1,5 @@
-Welcome to the cinnamon wiki!
+# Welcome to the cinnamon wiki!
 
-[How to create a new project]
+[How to create a new project] (https://github.com/MagenTys/cinnamon-jvm/wiki/Create-new-project)
+
+[Locating mechanisms]
