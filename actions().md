@@ -1,4 +1,4 @@
-byOffset(int x, int y);
+byOffset(int x, int y) https://github.com/MagenTys/cinnamon-jvm/wiki/hoverOver()
 
 click();
 
