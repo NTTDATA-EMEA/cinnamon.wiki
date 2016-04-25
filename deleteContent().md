@@ -1,0 +1,1 @@
+actions().deleteContent().on(mainMenu);
