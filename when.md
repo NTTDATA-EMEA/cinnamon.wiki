@@ -1,1 +1,1 @@
-pageEelement..when(ElementConditions conditions)
+pageEelement.when(ElementConditions conditions)
