@@ -16,4 +16,4 @@
 
 [scrollIntoView()] (https://github.com/MagenTys/cinnamon-jvm/wiki/scrollIntoView())
 
-[hoverOver()] https://github.com/MagenTys/cinnamon-jvm/wiki/hoverOver()
+[hoverOver()] (https://github.com/MagenTys/cinnamon-jvm/wiki/hoverOver())
