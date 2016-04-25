@@ -5,7 +5,7 @@ Locator yaml files store the location of the web page elements to be used within
 The following object identifiers or locators are supported _id, name, css, path_, and should be used in that order of precedence whenever possible
 
 ## Examples:
-### id 
+### id: 
 >     with html:
 >     <h1 id="myHeader">Hello World!</h1>  
 >
