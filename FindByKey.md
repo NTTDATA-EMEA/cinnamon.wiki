@@ -1,4 +1,4 @@
-Use the FindByKey annotation to locate elements that you have defined in your Locator yaml files 
+Use the FindByKey annotation to locate elements that you have defined in your [Locator Files] (https://github.com/MagenTys/cinnamon-jvm/wiki/Locator-files)
 
 ## Examples:
 
