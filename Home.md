@@ -14,4 +14,4 @@
 
 [Inspect] (https://github.com/MagenTys/cinnamon-jvm/wiki/inspect())
 
-[synchroniser] (https://github.com/MagenTys/cinnamon-jvm/wiki/synchroniser())
+[Synchroniser] (https://github.com/MagenTys/cinnamon-jvm/wiki/synchroniser())
