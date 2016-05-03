@@ -8,4 +8,10 @@
 
 [Page Element Collection] (https://github.com/MagenTys/cinnamon-jvm/wiki/pageElementCollection)
 
+[Page Element Conditions] (https://github.com/MagenTys/cinnamon-jvm/wiki/Conditions)
+
 [Actions] (https://github.com/MagenTys/cinnamon-jvm/wiki/actions())
+
+[Inspect] (https://github.com/MagenTys/cinnamon-jvm/wiki/inspect())
+
+[synchroniser] (https://github.com/MagenTys/cinnamon-jvm/wiki/synchroniser())
