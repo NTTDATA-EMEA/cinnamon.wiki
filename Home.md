@@ -4,6 +4,8 @@
 
 [Locating mechanisms] (https://github.com/MagenTys/cinnamon-jvm/wiki/Locating-Mechanisms)
 
-[The Page Element] (https://github.com/MagenTys/cinnamon-jvm/wiki/pageElement)
+[Page Element] (https://github.com/MagenTys/cinnamon-jvm/wiki/pageElement)
+
+[Page Element Collection] (https://github.com/MagenTys/cinnamon-jvm/wiki/pageElementCollection)
 
 [Actions] (https://github.com/MagenTys/cinnamon-jvm/wiki/actions())
