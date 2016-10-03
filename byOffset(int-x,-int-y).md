@@ -1,1 +1,0 @@
-actions().byOffset(1, 1).click().on(mainMenu);
