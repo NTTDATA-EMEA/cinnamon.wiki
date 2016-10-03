@@ -3,7 +3,7 @@ The archetype currently creates a project that comprises our cucumber-jvm and we
 
 To create a project:  
 1. Switch to a folder where you want to create the new project and run:  
-`mvn archetype:generate -DarchetypeGroupId=io.magentys -DarchetypeArtifactId=jmcore-archetype`  
+`mvn archetype:generate -DarchetypeGroupId=io.magentys -DarchetypeArtifactId=cinnamon-archetype`  
 2. Follow the prompts, entering the archetype property values:
 
 * Define value for property 'groupId': : eg. `com.acme`
