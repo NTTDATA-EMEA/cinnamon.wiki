@@ -1,9 +1,9 @@
 # Use the Maven Archetype to create a new project template
 The archetype currently creates a project that comprises our cucumber-jvm and webdriver modules. There are plans to provide other archetypes to fit your specific needs. Please let us know what they are.
 
-To create a project:
-1. Switch to a folder where you want to create the new project and run: `mvn archetype:generate
--DarchetypeGroupId=io.magentys -DarchetypeArtifactId=jmcore-archetype`
+To create a project:  
+1. Switch to a folder where you want to create the new project and run:  
+`mvn archetype:generate -DarchetypeGroupId=io.magentys -DarchetypeArtifactId=jmcore-archetype`  
 2. Follow the prompts, entering the archetype property values:
 
 * Define value for property 'groupId': : eg. `com.acme`
