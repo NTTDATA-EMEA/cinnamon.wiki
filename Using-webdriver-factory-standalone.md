@@ -1,10 +1,10 @@
 You may use the webdriver factory in isolation, however is not required if `cinnamon-webdriver` has already been added as a dependency: 
 ```
-        <dependency>
-                <groupId>io.magentys</groupId>
-                <artifactId>cinnamon-webdriver-factory</artifactId>
-                <version>0.0.2</version>
-        </dependency>
+<dependency>
+    <groupId>io.magentys</groupId>
+    <artifactId>cinnamon-webdriver-factory</artifactId>
+    <version>0.0.2</version>
+</dependency>
 ```
 
 In your code use CinnamonWebDriverConfig: 
@@ -12,14 +12,14 @@ In your code use CinnamonWebDriverConfig:
 ```
 public class MyProject { 
     
- public static void main(String [] args) {
-    DriverConfig driverConfig = CinnamonWebDriverConfig.driverConfig();
-    String remoteUrl = cinnamonWebDriverConfig.hubUrl();
-    WebDriver driver = WebDriverFactory.getDriver(driverConfig.desiredCapabilities(), remoteUrl);
-    driver.get("http://www.google.com");
-    //Do some awesome testing
-    driver.quit();
- }
+    public static void main(String [] args) {
+        DriverConfig driverConfig = CinnamonWebDriverConfig.driverConfig();
+        String remoteUrl = cinnamonWebDriverConfig.hubUrl();
+        WebDriver driver = WebDriverFactory.getDriver(driverConfig.desiredCapabilities(), remoteUrl);
+        driver.get("http://www.google.com");
+        //Do some awesome testing
+        driver.quit();
+    }
 }
 ```
 
