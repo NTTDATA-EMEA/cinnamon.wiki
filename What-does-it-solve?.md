@@ -22,6 +22,26 @@ assertThat(button.isEnabled(), equalTo(true))
 assertThat(button.getText(), containsString("OK") // Goes stale here ...
 ```
 
-WebDriver caters for this nicely with its FluentWait and ExpectedConditions but it requires a deeper understanding of the WebDriver APIs and perhaps a fair degree of boilerplate code.
+WebDriver caters for this nicely with its FluentWait and ExpectedConditions but it requires a deeper understanding of the WebDriver APIs and perhaps a fair degree of boilerplate code. We have leveraged FluentWait, created our own ExpectedConditions and provided our own APIs for finding an element based on a set on WebElement conditions. This not only serves to allow an element to be located in a specific state, it also acts as a filter mechanism for locating elements that may not be uniquely be identified by the standard WebDriver locating mechanisms.
+
+**WebDriver**
+```
+FluentWait<WebDriver> wait = new FluentWait<WebDriver>(webDriver).
+                pollingEvery(100, TimeUnit.MILLISECONDS).
+                withTimeout(5000, TimeUnit.MILLISECONDS);
+WebElement someClassElement = wait.until(ExpectedConditions.presenceOfElementLocated(By.cssSelector(".some-class")));
+assertTrue(someClassElement.isEnabled());
+assertThat(someClassElement.getText(), containsString("some text"));
+someClassElement.click();
+``` 
+
+**Cinnamon**
+```
+@FindBy(css = ".some-class")
+private PageElement someClassElement;
+...
+
+someClassElement.waitUntil(enabled.and(textContains("some text"))).click();
+```
 
 ...
