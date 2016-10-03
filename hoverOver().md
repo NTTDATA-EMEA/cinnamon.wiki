@@ -1,1 +1,0 @@
-actions().hoverOver().on(mainMenu);
