@@ -9,6 +9,9 @@ Likewise, legacy SafariDriver (not Apple's) does not support the interactions AP
 
 Our aim has to be to standardise behaviours and use synthetic events where interaction APIs are not supported. When using chrome we will scroll an element into the view port if an ElementNotVisibleException is encountered and then reattempt the click.
 
+##### Implicit Waits
+We don't use them
+
 #### Finding elements
 One of the biggest headaches in using WebDriver is the possibility of encountering the dreaded StaleElementException after having found an element and subsequently trying to interact with it. Some asynchronous event may subsequently complete causing the DOM to refresh an the found element to become stale, i.e.
 
