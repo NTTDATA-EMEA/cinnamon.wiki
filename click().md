@@ -1,1 +1,0 @@
-actions().click().on(mainMenu);
