@@ -9,3 +9,5 @@
 [Cinnamon modules] (https://github.com/MagenTys/cinnamon/wiki/Cinnamon-modules)
 
 [Cinnamon APIs] (https://github.com/MagenTys/cinnamon/wiki/Cinnamon-APIs)
+
+[Using the webdriver-factory module standalone] (https://github.com/MagenTys/cinnamon/wiki/Using-webdriver-factory-standalone)
