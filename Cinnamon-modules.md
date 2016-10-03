@@ -1,16 +1,19 @@
-Cinnamon currently exposes the following modules: 
+## Summary
+Cinnamon currently comprises the following modules: 
 
-* `cinnamon-webdriver`
-* `cinnamon-vendor-saucelabs`
-* `cinnamon-vendor-browserstack`
-* `cinnamon-cucumber`
+* **cinnamon-webdriver**
+* **cinnamon-vendor-saucelabs**
+* **cinnamon-vendor-browserstack**
+* **cinnamon-cucumber**
 
 And utilises internally : 
 
-* `cinnamon-core`
-* `cinnamon-webdriver-factory`
-* `cinnamon-vendor-support`
+* **cinnamon-core**
+* **cinnamon-webdriver-factory**
+* **cinnamon-vendor-support**
 
-It provides an archetype for project creation: `cinnamon-archetype`
+It provides an archetype for [creating a project](https://github.com/MagenTys/cinnamon/wiki/Creating-a-new-project)
 
-Examples can be found at `cinnamon-acceptance-test`
+Our acceptance tests provide some examples and can be found under **cinnamon-acceptance-test**
+
+Most of the modules have a dependency on our core module, but some can be used standalone such as **cinnamon-webdriver-factory**
