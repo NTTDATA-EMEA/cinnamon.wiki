@@ -2,7 +2,7 @@
 
 [Getting started] (https://github.com/MagenTys/cinnamon/wiki/Getting-started)
 
-[Creating a new project] (https://github.com/MagenTys/cinnamon-jvm/wiki/Create-new-project)
+[Creating a new project] (https://github.com/MagenTys/cinnamon-jvm/wiki/Creating-a-new-project)
 
 [What does it solve?] (https://github.com/MagenTys/cinnamon/wiki/What-does-it-solve%3F)
 
