@@ -13,7 +13,7 @@ Our aim has to be to standardise behaviours and use synthetic events where inter
 We don't use them
 
 #### Finding elements
-One of the biggest headaches in using WebDriver is the possibility of encountering the dreaded StaleElementException after having found an element and subsequently trying to interact with it. Some asynchronous event may subsequently complete causing the DOM to refresh an the found element to become stale, i.e.
+One of the biggest headaches in using WebDriver is the possibility of encountering the dreaded StaleElementException after having found an element and subsequently trying to interact with it. Some asynchronous event may subsequently complete causing the DOM to refresh and the found element to become stale, i.e.
 
 ```
 WebElement button = webDriver.findElement(By.cssSelector("#button1"));
