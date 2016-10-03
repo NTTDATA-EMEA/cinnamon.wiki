@@ -1,1 +1,0 @@
-actions().clear().on(mainMenu);
