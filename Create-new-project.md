@@ -26,4 +26,4 @@ eg. 2.0, 2.0.1, 1.3.1
 
 * Confirm properties configuration: eg. `Y`
 
-Your done! The project should now be created in the current folder
+You're done! The project should now be created in the current folder
