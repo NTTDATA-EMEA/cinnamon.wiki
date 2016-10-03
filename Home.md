@@ -7,3 +7,5 @@
 [What does it solve?] (https://github.com/MagenTys/cinnamon/wiki/What-does-it-solve%3F)
 
 [Cinnamon modules] (https://github.com/MagenTys/cinnamon/wiki/Cinnamon-modules)
+
+[Cinnamon APIs] (https://github.com/MagenTys/cinnamon/wiki/Cinnamon-APIs)
