@@ -9,7 +9,7 @@ Likewise, legacy SafariDriver (not Apple's) does not support the interactions AP
 
 Our aim has to be to standardise behaviours and use synthetic events where interaction APIs are not supported. When using chrome we will scroll an element into the view port if an ElementNotVisibleException is encountered and then reattempt the click.
 
-##### Implicit Waits
+#### Implicit Waits
 We don't use them
 
 #### Finding elements
