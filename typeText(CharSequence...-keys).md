@@ -1,1 +1,0 @@
-actions().typeText("dd").on(mainMenu);
