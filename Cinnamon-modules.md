@@ -1,4 +1,4 @@
-Cinnamon exposes the following modules: 
+Cinnamon currently exposes the following modules: 
 
 * `cinnamon-webdriver`
 * `cinnamon-vendor-saucelabs`
@@ -11,4 +11,6 @@ And utilises internally :
 * `cinnamon-webdriver-factory`
 * `cinnamon-vendor-support`
 
-It provides an archetype for project creation: `cinnamon-archetype` and examples can be found at `cinnamon-acceptance-test`
+It provides an archetype for project creation: `cinnamon-archetype`
+
+Examples can be found at `cinnamon-acceptance-test`
