@@ -10,7 +10,7 @@ Likewise, legacy SafariDriver (not Apple's) does not support the interactions AP
 Our aim has to be to standardise behaviours and use synthetic events where interaction APIs are not supported. When using chrome we will scroll an element into the view port if an ElementNotVisibleException is encountered and then reattempt the click.
 
 ### Implicit Waits
-We don't use them. Why? See:
+We don't use them. Some explanations as to why:
 
 * [Jim Evans answer from StackOverflow](http://stackoverflow.com/questions/15164742/combining-implicit-wait-and-explicit-wait-together-results-in-unexpected-wait-ti/15174978#15174978)
 * [Is it bad practice to use implicit waits?](http://sqa.stackexchange.com/questions/12583/is-it-a-bad-practice-to-use-implicit-wait-in-selenium-webdriver-should-one-use)
