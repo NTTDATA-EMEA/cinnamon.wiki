@@ -14,7 +14,7 @@ public class MyProject {
     
     public static void main(String [] args) {
         DriverConfig driverConfig = CinnamonWebDriverConfig.driverConfig();
-        String remoteUrl = cinnamonWebDriverConfig.hubUrl();
+        String remoteUrl = CinnamonWebDriverConfig.hubUrl();
         WebDriver driver = WebDriverFactory.getDriver(driverConfig.desiredCapabilities(), remoteUrl);
         driver.get("http://www.google.com");
         //Do some awesome testing
