@@ -19,6 +19,7 @@ e.g. Some feature - **_Solutions_/ _Why Cinnamon_**
  * Command line
 
 ### Cucumber Integration
+* Easy integration with Cucumber
 
 ### WebDriverFactory
 * Default normalised WebDriver support across IE, Chrome, Safari
