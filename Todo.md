@@ -40,17 +40,13 @@ e.g. Some feature - **_Solutions_/ _Why Cinnamon_**
  * Elements and FindBy annotation element injection model
 * Element Actions
  * Unified implementation across Chrome, IE, Safari and other browsers
-  * ChromeActions
-   * Click workaround for Chrome - scrollBeforeClickAction
-  * InternetExplorerActions
-   * Mouse hover workaround for IE - JQueryHover
-  * SafariActions
-   * Hover workaround - DOM event hoverOver
-   * doubleClick workaround - DOM event doubleClick
-  * Delayable actions - for actions to be performed with a delay
-  * Point based actions (perform actions at a specific point on the screen)
-  * Select actions - byIndex, byValue, byVisibleText, byVisibleTextContains
-  * Action timeouts
+  * ChromeActions - Click workaround for Chrome - scrollBeforeClickAction
+  * InternetExplorerActions - Mouse hover workaround for IE - JQueryHover
+  * SafariActions - Hover workaround - DOM event hoverOver, doubleClick workaround - DOM event doubleClick
+ * Delayable actions - for actions to be performed with a delay
+ * Point based actions (perform actions at a specific point on the screen)
+ * Select actions - byIndex, byValue, byVisibleText, byVisibleTextContains
+ * Action timeouts
 * Element Collections
  * PageElementCollection
   * 'Wildcard' locator
