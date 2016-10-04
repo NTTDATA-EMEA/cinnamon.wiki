@@ -3,10 +3,14 @@
 This is the set of 'features' extracted from the Cinnamon code.
 Should be covered in 'Solutions' or 'Why Cinnamon' or 'Examples'.
 
-Project Initiation
+If we think at item is covered we should mark it as such.
+
+e.g. Some feature - **_Solutions_/ _Why Cinnamon_**
+
+### Project Initiation
 * Easily create a new project from the Cinnamon archetype
 
-Environment Configuration
+### Environment Configuration
 * Easily specify an environment configuration file and Cinnamon will provide an Env object and manage it's lifecycle
 * Overridable configuration
  * Config file
@@ -14,9 +18,9 @@ Environment Configuration
  * Jenkins / TC parameterised configuration
  * Command line
 
-Cucumber Integration
+### Cucumber Integration
 
-WebDriverFactory
+### WebDriverFactory
 * Default normalised WebDriver support across IE, Chrome, Safari
 * Additional support for BrowserStack, SauceLabs, custom 3rd party browsers
 * Zero-configuration default browser profiles
@@ -24,7 +28,7 @@ WebDriverFactory
 * Easily provide additional driver configuration
 * Automatic driver dependency management (supporting CI build)
 
-WebDriver
+### WebDriver
 * PageElement
  * Stale element protection / zero element caching
  * Fluent expression of complex element interactions
