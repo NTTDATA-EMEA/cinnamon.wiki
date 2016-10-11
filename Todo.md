@@ -33,9 +33,8 @@ e.g. Some feature - **_Solutions_/ _Why Cinnamon_**
 * PageElement
  * Stale element protection / zero element caching
  * Fluent expression of complex element interactions
- * Extendible PageElements to define custom encapsulated element type interactions (not yet)
- * Optimised PageObject element declarations
- * Element collection location and sub-interaction
+ * Extendable PageElements to define custom encapsulated element type interactions (not yet)
+ * Element collection locator and sub-element iteration / interaction
 * Usage Pattern
  * Elements and FindBy annotation element injection model
 * Element Actions
@@ -44,13 +43,13 @@ e.g. Some feature - **_Solutions_/ _Why Cinnamon_**
   * InternetExplorerActions - Mouse hover workaround for IE - JQueryHover
   * SafariActions - Hover workaround - DOM event hoverOver, doubleClick workaround - DOM event doubleClick
  * Delayable actions - for actions to be performed with a delay
- * Point based actions (perform actions at a specific point on the screen)
+ * Point based actions - perform actions at a specific point on the screen
  * Select actions - byIndex, byValue, byVisibleText, byVisibleTextContains
  * Action timeouts
 * Element Collections
  * PageElementCollection
   * 'Wildcard' locator
-  * Found element interation
+  * Found element iteration
   * Zero element caching
 * Conditions
  * WebDriver conditions - AjaxFinished, DocumentReadyState
