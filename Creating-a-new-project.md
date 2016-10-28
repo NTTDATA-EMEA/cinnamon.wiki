@@ -4,8 +4,7 @@ The archetype currently creates a project that comprises our cucumber-jvm and we
 To create a project:  
 1. Ensure you have cloned the Cinnamon project locally
 
-2. Switch to a folder where you want to create the new project and run:  
-`mvn archetype:generate -DarchetypeGroupId=io.magentys -DarchetypeArtifactId=cinnamon-archetype`  
+2. Switch to a folder where you want to create the new project and run: `mvn archetype:generate -DarchetypeGroupId=io.magentys -DarchetypeArtifactId=cinnamon-archetype`  
 
 3. Follow the prompts, entering the archetype property values:
 
