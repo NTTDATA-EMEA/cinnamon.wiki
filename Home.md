@@ -6,6 +6,7 @@
 
 [Using Framework First Steps] (./Using-Framework-First-Steps)
 
+[Building a TestSuite] (./Building-a-TestSuite)
 
 [Getting started] (https://github.com/MagenTys/cinnamon/wiki/Getting-started)
 
