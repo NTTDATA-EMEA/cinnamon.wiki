@@ -30,6 +30,13 @@ The following command will download the shared packages using Maven into your lo
 NOTE: On an intermitent network this can sometimes fail due to package download failures.  Be persistent. 
 
 ```
-mvn compile
+mvn clean compile
 ```
 
+NOTE: Current Tip Of Tree version requires a change in the pom.xml.  Current version of cinnamon.version is set to 0.0.3 but this is not available yet. Change the settings to <cinnamon.version>0.0.2</cinnamon.version> 
+
+Once you have compiled the code. You will now need to start developing some tests. 
+
+To do this follow the steps in [Single-Stepping-an-Example](./Single-Stepping-an-Example)
+But instead of using AllTests use DevTests as the configuration to run.
+ 
