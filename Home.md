@@ -1,8 +1,11 @@
 # Welcome to the cinnamon wiki!
 
-[First Steps] (./First-Steps)
+[Developing Framework First Steps] (./Developing-Framework-First-Steps)
 
 [Single Stepping an Example] (./Single-Stepping-an-Example)
+
+[Using Framework First Steps] (./Using-Framework-First-Steps)
+
 
 [Getting started] (https://github.com/MagenTys/cinnamon/wiki/Getting-started)
 
