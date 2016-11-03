@@ -1,5 +1,9 @@
 # Welcome to the cinnamon wiki!
 
+[First Steps] (./First-Steps)
+
+[Single Stepping an Example] (./Single-Stepping)
+
 [Getting started] (https://github.com/MagenTys/cinnamon/wiki/Getting-started)
 
 [Creating a new project] (https://github.com/MagenTys/cinnamon-jvm/wiki/Creating-a-new-project)
