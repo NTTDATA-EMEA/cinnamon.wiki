@@ -28,7 +28,7 @@ This will verify that the rest of your environment is compatible.
 Change the directory of your shell into the "acceptance-tests" folder and run for Chrome or the browser of your choice.
 
 ```
-mvn clean install -DbrowserProfile=chrome
+mvn clean verify -DbrowserProfile=chrome
 ```
 
 Upon successful completion of this task we are ready to single step through the some of the tests. 
