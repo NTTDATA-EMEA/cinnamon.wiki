@@ -2,7 +2,7 @@
 
 [First Steps] (./First-Steps)
 
-[Single Stepping an Example] (./Single-Stepping)
+[Single Stepping an Example] (./Single-Stepping-an-Example)
 
 [Getting started] (https://github.com/MagenTys/cinnamon/wiki/Getting-started)
 
