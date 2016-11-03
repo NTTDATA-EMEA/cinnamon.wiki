@@ -1,15 +1,14 @@
-# First Steps
-
 # macOS
 
-You'll need to install Java (Version 8) and Maven (3.x). To do this you can use a package manager such as [brew](http://brew.sh/) 
+You'll need to install Java (Version 8) and Maven (3.x). To do this you can use a package manager such as [brew](http://brew.sh/).
+
 To check the tools are pathed using the following commands: 
 ```
 java -version
 mvn -version
 ```
 
-Now you'll need to clone the repo into the path you'd like to work from. 
+Then you'll need to clone the repo into the path you'd like to work from. 
 ```
 git clone https://github.com/MagenTys/cinnamon.git
 ```
@@ -29,7 +28,7 @@ This will verify that the rest of your environment is compatible.
 Change the directory of your shell into the "acceptance-tests" folder and run for Chrome or the browser of your choice.
 
 ```
-mvn clean install -DbrowserProfile=chrome"
+mvn clean install -DbrowserProfile=chrome
 ```
 
 Upon successful completion of this task we are ready to single step through the some of the tests. 
