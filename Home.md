@@ -2,19 +2,19 @@
 
 [Developing Framework First Steps] (./Developing-Framework-First-Steps)
 
-[Single Stepping an Example] (./Single-Stepping-an-Example)
+[Single Stepping an Example](./Single-Stepping-an-Example)
 
-[Using Framework First Steps] (./Using-Framework-First-Steps)
+[Using Framework First Steps](./Using-Framework-First-Steps)
 
-[Building a TestSuite] (./Building-a-TestSuite)
+[Building a TestSuite](./Building-a-TestSuite)
 
-[Getting started] (https://github.com/MagenTys/cinnamon/wiki/Getting-started)
+[Getting started](https://github.com/MagenTys/cinnamon/wiki/Getting-started)
 
-[Creating a new project] (https://github.com/MagenTys/cinnamon-jvm/wiki/Creating-a-new-project)
+[Creating a new project](https://github.com/MagenTys/cinnamon-jvm/wiki/Creating-a-new-project)
 
-[What does it solve?] (https://github.com/MagenTys/cinnamon/wiki/What-does-it-solve%3F)
+[What does it solve?](https://github.com/MagenTys/cinnamon/wiki/What-does-it-solve%3F)
 
-[Cinnamon modules] (https://github.com/MagenTys/cinnamon/wiki/Cinnamon-modules)
+[Cinnamon modules](https://github.com/MagenTys/cinnamon/wiki/Cinnamon-modules)
 
 [Cinnamon APIs] (https://github.com/MagenTys/cinnamon/wiki/Cinnamon-APIs)
 
