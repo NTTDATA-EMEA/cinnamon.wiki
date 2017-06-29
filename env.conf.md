@@ -22,7 +22,7 @@ sit : {
 }
 ```
 
-##Specifying which env profile to use
+## Specifying which env profile to use
 The correct profile too use is specified in the maven command
 ```
 mvn clean install -Denv=sit
