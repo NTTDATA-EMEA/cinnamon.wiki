@@ -4,3 +4,4 @@
      - [Environment profiles](https://github.com/MagenTys/cinnamon/wiki/Environment-Profiles)
      - [Running the tests](https://github.com/MagenTys/cinnamon/wiki/Running-the-tests)
 * [Using Cinnamon]()
+     - [PageElements](https://github.com/MagenTys/cinnamon/wiki/PageElement)
