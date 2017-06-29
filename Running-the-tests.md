@@ -11,3 +11,4 @@ Where:
 ### Other Parameters  
 * `-DhubUrl` : Specifies the remote grid url and will instantiate a remote webdriver based on the browserProfile capabilties  
 * `-DwebDriverConfig` : When external webdriver configuration is injected to the project this should give the path to this file  
+* `-Pparallel` : Runs the tests in multiple sessions in parallel
