@@ -3,6 +3,13 @@ With Cinnamon we have enhanced the standard WebElement to enable searching for e
 PageElements can be declared with Selenium's standard `@FindBy` annotations
 
 ```
-@FindBy(id = element-id)
+@FindBy(id = "element-id")
 PageElement myElement;
+```
+
+They can also use an external locator system
+
+```
+@FindByKey("login-page.login-button")
+PageElement loginButton;
 ```
