@@ -8,7 +8,7 @@ Read our Guide to ‘Building a new Cinnamon project’
 ### No need to donwload the correct WebDriver
 When you build your tests for the first time, Cinnamon will pull the latest driver for your specified browser*. After that it will grab it from your cache. 
 
-*for example
+*for example  
 _mvn clean install -DbrowserProfile=chrome or_
 _mvn clean install -DbrowserProfile=firefox_
 
