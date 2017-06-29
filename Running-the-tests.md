@@ -3,9 +3,11 @@ The tests can be built with the following maven command
 mvn clean install -DbrowserProfile=chrome -Denv=myEnv -Dcucumber.options="--tags @myTag"
 ```
 
-### Parameters summary
-* `-DbrowserProfile` : Specifies the browser profile for the webdriver  
+Where:
+**-DbrowserProfile** is the browser profile you want to run the tests with
+**-Denv** is the name of the environment profile defined in env.conf
+**-Dcucumber.options** allows you to specify tags you want to be included in the run using "--tags @myTag"
+
+### Other Parameters  
 * `-DhubUrl` : Specifies the remote grid url and will instantiate a remote webdriver based on the browserProfile capabilties  
 * `-DwebDriverConfig` : When external webdriver configuration is injected to the project this should give the path to this file  
-* `-Denv` : Which environment profile settings to pick up to test against  
-* `-Dcucumber.options` : when `cinnamon-cucumber` is used, you may specify cucumber tags for the execution  
