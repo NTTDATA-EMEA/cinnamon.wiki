@@ -27,4 +27,5 @@ myElement.waitUntil(displayed.and(enabled)).click();
 
 ### Developed by Industry Leaders
 Cinnamon is developed and used by MagenTys - Experts and leaders in test automation and BDD, worldwide. If anyone knows what makes a great automation framework, its us! 
+
 Visit our website for more info -  https://magentys.io/
