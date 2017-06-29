@@ -22,5 +22,11 @@ sit : {
 }
 ```
 
+##Specifying which env profile to use
+The correct profile too use is specified in the maven command
+```
+mvn clean install -Denv=sit
+```
+
 ## Using Env in your project
 The configuration library used is [typesafe config] (https://github.com/typesafehub/config). Env is a wrapper for typesafe config, so you can still use standard typesafe config if necessary.
