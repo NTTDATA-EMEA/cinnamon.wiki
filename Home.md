@@ -1,6 +1,6 @@
 # Welcome to the cinnamon wiki!
 
-[Developing Framework First Steps] (./Developing-Framework-First-Steps)
+[Developing Framework First Steps](./Developing-Framework-First-Steps)
 
 [Single Stepping an Example](./Single-Stepping-an-Example)
 
@@ -16,6 +16,6 @@
 
 [Cinnamon modules](https://github.com/MagenTys/cinnamon/wiki/Cinnamon-modules)
 
-[Cinnamon APIs] (https://github.com/MagenTys/cinnamon/wiki/Cinnamon-APIs)
+[Cinnamon APIs](https://github.com/MagenTys/cinnamon/wiki/Cinnamon-APIs)
 
-[Using the webdriver-factory module standalone] (https://github.com/MagenTys/cinnamon/wiki/Using-webdriver-factory-standalone)
+[Using the webdriver-factory module standalone](https://github.com/MagenTys/cinnamon/wiki/Using-webdriver-factory-standalone)
