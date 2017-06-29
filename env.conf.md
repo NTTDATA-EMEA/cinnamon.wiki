@@ -1,0 +1,26 @@
+Cinnamon provides a way to manage the different environments you may need to configure and test against. It helps manage the different settings by using a config file named `env.conf`: 
+
+```
+default : {
+  baseUrl : "http://localhost:8080"
+
+  # Examples of additional config
+  db : {
+    url : "some/url"
+    # Examples of external properties that may be needed
+    username : ${?dbUsername}
+    password : ${?dbPassword}
+  }
+}
+
+st : {
+  baseUrl : "http://st:8080"
+}
+
+sit : {
+  baseUrl : "http://sit:8080"
+}
+```
+
+## Using Env in your project
+The configuration library used is [typesafe config] (https://github.com/typesafehub/config). Env is a wrapper for typesafe config, so you can still use standard typesafe config if necessary.
