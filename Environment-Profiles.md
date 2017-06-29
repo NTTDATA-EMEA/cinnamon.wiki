@@ -29,4 +29,7 @@ mvn clean install -Denv=sit
 ```
 
 ## Using Env in your project
-The configuration library used is [typesafe config] (https://github.com/typesafehub/config). Env is a wrapper for typesafe config, so you can still use standard typesafe config if necessary.
+We have utilised the [typesafe config](https://github.com/typesafehub/config) API for parsing config files. Env is a wrapper for typesafe config, so you can still use standard typesafe config if necessary. env.config entries are stored as key/value pairs. 
+Here is an example of how Env can be used to open a browser at the URL of the specified environment, with the key 'base-url'  
+```
+open(env.config.getString("base-url"));
