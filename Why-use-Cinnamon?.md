@@ -1,8 +1,9 @@
 # Why use cinnamon?
-Cinnamon is a user friendly, Selenium-based, Cucumber enabled automation framework. Don’t be fooled by how easy Cinnamon is to use, at it’s core it is powerful - Unlocking the true potential of WebDriver. While other frameworks have tried to make selenium slightly easier to use, Cinnamon has gone way further. Let’s take a look at some of the reasons why you should choose Cinnamon.
+Cinnamon is a user friendly, Selenium-based, Cucumber enabled automation framework. Don’t be fooled by how easy Cinnamon is to use, at it’s core it is powerful - Unlocking the true potential of WebDriver. While other frameworks have tried to make selenium slightly easier to use, Cinnamon has gone way further.  
+Let’s take a look at some of the reasons why you should choose Cinnamon.
 
 ### Ready to go within minutes
-Simply generate a fully functional template project with examples included by using the maven archetype, then you are ready to start writing and implementing scenarios immediately. 
+Simply generate a fully functional template project with examples included by using the maven archetype, then you are ready to start writing and implementing scenarios immediately.   
 Read our Guide to ‘Building a new Cinnamon project’
 
 ### No need to donwload the correct WebDriver
