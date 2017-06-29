@@ -1,5 +1,5 @@
 # Why use cinnamon?
-Cinnamon is a user friendly, Selenium-based, Cucumber enabled automation framework. Don’t be fooled by how easy Cinnamon is to use, at it’s core it is powerful - Unlocking the true potential of WebDriver. While other frameworks have tried to make selenium slightly easier to use, Cinnamon has gone way further.  
+Cinnamon is a user friendly, Selenium-based, Cucumber enabled automation framework. Don’t be fooled by how easy Cinnamon is to use, at it’s core it is powerful - Unlocking the true potential of WebDriver. While other frameworks have tried to make selenium slightly easier to use, Cinnamon has gone way further. And it is not only WebDriver, but supports Rest api testing by default, to enforce the testing pyramid usage.
 Let’s take a look at some of the reasons why you should choose Cinnamon.
 
 ### Ready to go within minutes
