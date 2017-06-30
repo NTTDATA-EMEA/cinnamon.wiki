@@ -5,7 +5,7 @@ Cinnamon is a user friendly, Selenium-based, Cucumber enabled automation framewo
 Simply generate a fully functional template project with examples included by using the maven archetype, then you are ready to start writing and implementing scenarios immediately.   
 Read our Guide to [Generating new Cinnamon template project](./creating-a-new-project)
 
-### No need to donwload the correct WebDriver
+### No need to download the correct WebDriver
 When you build your tests for the first time, Cinnamon will pull the latest driver for your specified browser*. After that it will grab it from your cache (if no updates are available). 
 
 *for example  
@@ -21,7 +21,8 @@ Cinnamon uses fluent waits, which rely on the outcome of specified conditions to
 ### PageElements - WebElements on steroids
 Cinnamon’s PageElements enhance Selenium’s WebElements. Providing our powerful customised locating mechanisms, and enabling you to lookup elements with conditions, using efficient synchronisations, with a focus on fluency.
 
-`myElement.waitUntil(displayed.and(enabled)).click();`
+`myElement.waitUntil(displayed.and(enabled)).click();`   
+[Read more...](./PageElement)
 
 ### REST API Support
 While UI testing is important, we are big advocates of the testing pyramid and testing at the service layer. This is why we have provided support for Restful API testing.
