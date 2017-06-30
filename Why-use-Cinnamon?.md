@@ -3,7 +3,7 @@ Cinnamon is a user friendly, Selenium-based, Cucumber enabled automation framewo
 
 ### Ready to go within minutes
 Simply generate a fully functional template project with examples included by using the maven archetype, then you are ready to start writing and implementing scenarios immediately.   
-Read our Guide to ‘Building a new Cinnamon project’
+Read our Guide to [Generating new Cinnamon template project](./generating-a-new-cinnamon-project)
 
 ### No need to donwload the correct WebDriver
 When you build your tests for the first time, Cinnamon will pull the latest driver for your specified browser*. After that it will grab it from your cache (if no updates are available). 
