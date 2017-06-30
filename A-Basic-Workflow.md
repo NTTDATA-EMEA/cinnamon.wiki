@@ -25,3 +25,21 @@ Step Definition
             googlePage.search(searchTerm);
         }
     }
+
+Page Object
+
+    public class GooglePage{
+    
+        @FindBy(id = searchInputId)
+        PageElement searchInput;
+        @FindBy(id = searchButtonId)
+        PageElement searchButton;
+    
+        public void enterSearchTerm(String searchTerm){
+            searchInput.waitUntil(displayed).typeText(searchTerm);
+        }
+
+        public void clickSearchButton(){
+            searchButton.click();
+        }
+    } 
