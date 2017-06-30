@@ -3,5 +3,5 @@
      - [Generate a new Cinnammon project](https://github.com/MagenTys/cinnamon/wiki/Creating-a-new-project)
      - [Environment profiles](https://github.com/MagenTys/cinnamon/wiki/Environment-Profiles)
      - [Running the tests](https://github.com/MagenTys/cinnamon/wiki/Running-the-tests)
-* [Using Cinnamon]()
+* [Using Cinnamon](./Using-Cinnamon)
      - [PageElements](https://github.com/MagenTys/cinnamon/wiki/PageElement)
