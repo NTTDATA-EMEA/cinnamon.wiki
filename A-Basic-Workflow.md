@@ -83,3 +83,5 @@ Running the tests
 ```
 mvn clean install -DbrowserProfile=chrome -Denv=another-env -Dcucumbber.options="--tags @sanity"
 ```
+
+Simple huh? Why not try it out for yourself? Start by [generating a template project](./creating-a-new-project)
