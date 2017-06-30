@@ -13,3 +13,10 @@ They can also use an external locator system
 @FindByKey("login-page.login-button")
 PageElement loginButton;
 ```
+
+### waitUntil()
+Fluent waits are considered the most efficient, versatile synchronising mechanism available. By waiting until expected conditions are met, we can ensure the test will not fail because of slow loading pages or network issues, and the use of polling for these conditions shaves precious time off of the overall execution.
+
+Below we can see Cinnamon's smart synchronisations and actions in one fluent line of code.
+
+`loginButton.waitUntil(enabled).click()`
