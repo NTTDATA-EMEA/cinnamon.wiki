@@ -4,4 +4,4 @@ To use Cinnamon you will require the following:
 - Git
 - Maven
 
-Once you have these, you can go ahead a [Generate a Cinnamon template project](./create-a-new-project)
+Once you have these, you can go ahead a [Generate a Cinnamon template project](./creating-a-new-project)
