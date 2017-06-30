@@ -5,6 +5,7 @@ BDD Scenario
      @google
     Feature: Google Search
 	    
+     @sanity
     Scenario: Valid search returns results
        When I search for "Cinnamon"
        Then I should see results
@@ -62,3 +63,23 @@ Hooks
             open(Env.env().config.getString("base-url"));  //Opens the browser and navigates to the URL defined in env.conf
             assertThat("Cannot open the google", googlePage.searchInput.isDisplayed(), equalTo(true));
         }
+
+env.conf
+
+    default : {
+      base-url : "http://www.google.com"
+    }
+
+    staging: {
+      base-url : "http://googles-staging-site.com"
+    }
+
+    another-env: {
+      base-url : "http://another-env-url.com"
+    }
+
+Running the tests
+
+```
+mvn clean install -DbrowserProfile=chrome -Denv=another-env -Dcucumbber.options="--tags @sanity"
+```
