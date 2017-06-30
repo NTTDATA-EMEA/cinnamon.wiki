@@ -14,8 +14,7 @@ _mvn clean install -DbrowserProfile=chrome_ or
 _mvn clean install -DbrowserProfile=firefox_
 
 ### Don’t worry about browser implementations
-Getting consistent behaviour across all of the common browsers can be frustrating. Luckily Cinnamons Webdriver Factory handles that for you. It will provide the correct implementation of an Action based on the browser specified in your mvn command (as seen above). 
-
+Getting consistent behaviour across all of the common browsers can be frustrating. Luckily Cinnamons Webdriver Factory handles that for you. It will provide the correct implementation of an Action based on the browser specified in your mvn command (as seen above).  
 
 ### Wait a sec!
 Cinnamon uses fluent waits, which rely on the outcome of specified conditions to be met rather than an arbitrary number of seconds to wait. This polling method is the most efficient and reliable way to use waits, and will save vital time in the overall execution time.
@@ -23,7 +22,10 @@ Cinnamon uses fluent waits, which rely on the outcome of specified conditions to
 ### PageElements - WebElements on steroids
 Cinnamon’s PageElements enhance Selenium’s WebElements. Providing our powerful customised locating mechanisms, and enabling you to lookup elements with conditions, using efficient synchronisations, with a focus on fluency.
 
-_myElement.waitUntil(displayed.and(enabled)).click();_
+`myElement.waitUntil(displayed.and(enabled)).click();`
+
+### REST API Support
+While UI testing is important, we are big advocates of the testing pyramid and testing at the service layer. This is why we have provided support for Restful API testing.
 
 ### Developed by Industry Leaders
 Cinnamon is developed and used by MagenTys - Experts and leaders in test automation and BDD, worldwide. If anyone knows what makes a great automation framework, its us! 
