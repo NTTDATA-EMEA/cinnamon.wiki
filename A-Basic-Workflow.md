@@ -31,9 +31,9 @@ Page Object
     public class GooglePage{
     
         @FindBy(id = searchInputId)
-        PageElement searchInput;
+        public PageElement searchInput;
         @FindBy(id = searchButtonId)
-        PageElement searchButton;
+        public PageElement searchButton;
     
         public GooglePage enterSearchTerm(String searchTerm){
             searchInput.waitUntil(displayed).typeText(searchTerm);
@@ -45,3 +45,20 @@ Page Object
             return this;
         }
     } 
+
+Hooks
+
+    public void Hooks{
+    
+        private final GooglePage googlePage;
+
+        @Inject
+        public Hooks(final GooglePage googlePage) {
+            this.googlePage = googlePage;
+        }
+
+        @Before("@google")
+        public void openWebSite() throws Throwable {
+            open(Env.env().config.getString("base-url"));  //Opens the browser and navigates to the URL defined in env.conf
+            assertThat("Cannot open the google", googlePage.searchInput.isDisplayed(), equalTo(true));
+        }
