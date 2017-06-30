@@ -1,6 +1,14 @@
 # Welcome to the cinnamon wiki!
 
-[Why Use Cinnamon?](./Why-use-cinnamon)
+[Why Use Cinnamon?](./Why-use-cinnamon)  
+
+[Getting Started](./getting-started)  
+
+[Using Cinnamon](./using-cinnamon)
+
+
+***
+
 
 [Developing Framework First Steps](./Developing-Framework-First-Steps)
 
@@ -9,8 +17,6 @@
 [Using Framework First Steps](./Using-Framework-First-Steps)
 
 [Building a TestSuite](./Building-a-TestSuite)
-
-[Getting started](https://github.com/MagenTys/cinnamon/wiki/Getting-started)
 
 [Creating a new project](https://github.com/MagenTys/cinnamon-jvm/wiki/Creating-a-new-project)
 
