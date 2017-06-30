@@ -1,6 +1,6 @@
 # Welcome to the cinnamon wiki!
 
-[Why Use Cinnamon?](./Why-use-cinnamon)  
+[Why Use Cinnamon?](./Why-use-cinnamon%3F)  
 
 [Getting Started](./getting-started)  
 
