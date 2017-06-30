@@ -1,5 +1,7 @@
 # Welcome to the cinnamon wiki!
 
+[Why Use Cinnamon?](./Why-use-cinnamon)
+
 [Developing Framework First Steps](./Developing-Framework-First-Steps)
 
 [Single Stepping an Example](./Single-Stepping-an-Example)
