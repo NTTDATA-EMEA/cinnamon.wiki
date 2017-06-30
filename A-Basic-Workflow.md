@@ -22,7 +22,7 @@ Step Definition
 
         @When("^I search for (*.?)
         public void i_search_for(String searchTerm){
-            googlePage.search(searchTerm);
+            googlePage.enterSearchTerm(searchTerm).clickSearchButton();
         }
     }
 
@@ -35,11 +35,13 @@ Page Object
         @FindBy(id = searchButtonId)
         PageElement searchButton;
     
-        public void enterSearchTerm(String searchTerm){
+        public GooglePage enterSearchTerm(String searchTerm){
             searchInput.waitUntil(displayed).typeText(searchTerm);
+            return this;
         }
 
-        public void clickSearchButton(){
+        public GooglePage clickSearchButton(){
             searchButton.click();
+            return this;
         }
     } 
