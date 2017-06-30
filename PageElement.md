@@ -20,3 +20,6 @@ Fluent waits are considered the most efficient, versatile synchronising mechanis
 Below we can see Cinnamon's smart synchronisations and actions in one fluent line of code.
 
 `loginButton.waitUntil(enabled).click()`
+
+We can also chain conditions together
+`loginButton.waitUntil(textContains("Login").and(enabled)).click();`
