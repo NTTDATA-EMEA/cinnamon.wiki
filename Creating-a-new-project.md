@@ -5,15 +5,13 @@ The archetype currently creates a project that comprises our cucumber-jvm and we
 
 To create a project:  
 
-1. Ensure you have cloned the Cinnamon project locally
+1. Switch to a folder where you want to create the new project and run: `mvn archetype:generate -DarchetypeGroupId=io.magentys -DarchetypeArtifactId=cinnamon-archetype`  
 
-2. Switch to a folder where you want to create the new project and run: `mvn archetype:generate -DarchetypeGroupId=io.magentys -DarchetypeArtifactId=cinnamon-archetype`  
-
-3. Follow the prompts, entering the archetype property values:
+2. Follow the prompts, entering the archetype property values:
 
 * Define value for property 'groupId': : eg. `com.acme`
 
-  >**groupId** will identify your project uniquely across all projects, so we need to enforce a naming schema. It has to follow the package name rules, what means that has to be at least as a domain name you control, and you can create as many subgroups as you want. eg. org.apache.maven, org.apache.commons. A good way to determine the granularity of the groupId is to use the project structure. That is, if the current project is a multiple module project, it should append a new identifier to the parent's groupId. eg. org.apache.maven, org.apache.maven.plugins, org.apache.maven.reporting
+  >**groupId** will identify your project uniquely across all projects, so we need to enforce a naming schema. It has to follow the package name rules, meaning it has to be at least as a domain name you control, and you can create as many subgroups as you want. eg. org.apache.maven, org.apache.commons. A good way to determine the granularity of the groupId is to use the project structure. That is, if the current project is a multiple module project, it should append a new identifier to the parent's groupId. eg. org.apache.maven, org.apache.maven.plugins, org.apache.maven.reporting
 
 * Define value for property 'artifactId': : eg. `acme-acceptance-tests`
 
@@ -31,4 +29,4 @@ eg. 2.0, 2.0.1, 1.3.1
 
 * Confirm properties configuration: eg. `Y`
 
-You're done! The project should now be created in the current folder
+And that's all there is to it! The project should now be created in the current folder
