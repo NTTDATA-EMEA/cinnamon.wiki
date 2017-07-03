@@ -26,6 +26,3 @@ We can also chain conditions together
 
 `loginButton.waitUntil(textContains("Login").and(enabled)).click();`    
 
-##Actions
-
-When using Actions with Cinnamon, you don't need to worry about how different browsers might behave differently. Page
