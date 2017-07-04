@@ -1,5 +1,6 @@
 The Page object serves the elements on the page and their interactions. 
-With Cinnamon we have enhanced the standard WebElement to enable searching for elements with conditions while applying efficient synchronisations. And all of this in fluent simplicity! 
+With Cinnamon we have enhanced the standard WebElement to enable searching for elements with conditions while applying efficient synchronisations. And all of this in fluent simplicity!   
+We have also customised the implementation of Actions so that You don't need to worry about them behaving differently on different browsers.
 
 PageElements can be declared with Selenium's standard `@FindBy` annotations
 
@@ -14,6 +15,9 @@ Cinnamon also provides an external locator system
 @FindByKey("login-page.login-button")
 PageElement loginButton;
 ```
+
+### Actions
+Selenium Actions are known to behave differently across the various browsers. We have made our own implementations of the most troublesome actions for each of the browsers. But you dont have to worry about specifying which implementation to use, our ActionsFactory will return the correct implementation based on the borwserProfile you specify at the point of running the tests. ie `-DbrowserProfile=chrome`   
 
 ### waitUntil()
 Fluent waits are considered the most efficient, versatile synchronising mechanism available. By waiting until expected conditions are met, we can ensure the test will not fail because of slow loading pages or network issues, and the use of polling for these conditions shaves precious time off of the overall execution.
