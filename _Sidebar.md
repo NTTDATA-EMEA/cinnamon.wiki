@@ -7,5 +7,5 @@
 * [Using Cinnamon](./Using-Cinnamon)
      - [A Basic Workflow](./A-Basic-Workflow)
      - [Environment profiles](https://github.com/MagenTys/cinnamon/wiki/Environment-Profiles)
-     - [PageElements](https://github.com/MagenTys/cinnamon/wiki/PageElement)
+     - [Page Object](https://github.com/MagenTys/cinnamon/wiki/PageElement)
      - [Running the tests](https://github.com/MagenTys/cinnamon/wiki/Running-the-tests)
