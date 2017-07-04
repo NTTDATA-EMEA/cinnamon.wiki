@@ -64,7 +64,7 @@ Hooks
             assertThat("Cannot open the google", googlePage.searchInput.isDisplayed(), equalTo(true));
         }
 
-env.conf
+env.conf ([read more](./Environment-Profiles))
 
     default : {
       base-url : "http://www.google.com"
