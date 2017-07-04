@@ -14,7 +14,7 @@ When you build your tests for the first time, Cinnamon will pull the latest driv
 
 
 ### Don’t worry about browser implementations
-Getting consistent behaviour across all of the common browsers can be frustrating. Luckily Cinnamons Webdriver Factory handles that for you. It will provide the correct implementation of an Action based on the browser specified in your mvn command (as seen above).  
+Getting consistent behaviour across all of the common browsers can be frustrating. Luckily Cinnamons ActionsFactory handles that for you. It will provide the correct implementation of an Action based on the browser specified in your mvn command (as seen above). 
 
 ### Wait a sec!
 Cinnamon uses fluent waits, which rely on the outcome of specified conditions to be met rather than an arbitrary number of seconds to wait. This polling method is the most efficient and reliable way to use waits, and will save vital time in the overall execution time.
