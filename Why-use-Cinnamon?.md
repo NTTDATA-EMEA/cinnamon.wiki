@@ -23,7 +23,7 @@ Cinnamon uses fluent waits, which rely on the outcome of specified conditions to
 Cinnamon’s PageElements enhance Selenium’s WebElements. Providing our powerful customised locating mechanisms, and enabling you to lookup elements with conditions, using efficient synchronisations, with a focus on fluency.
 
 `myElement.waitUntil(displayed.and(enabled)).click();`   
-[Read more...](./Page Object)
+[Read more...](./Page-Object)
 
 ### REST API Support
 While UI testing is important, we are big advocates of the testing pyramid and testing at the service layer. This is why we have provided support for Restful API testing.
