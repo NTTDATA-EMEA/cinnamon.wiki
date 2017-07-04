@@ -17,7 +17,7 @@ PageElement loginButton;
 ```
 
 ### Actions
-Selenium Actions are known to behave differently across the various browsers. For example, if an element is not in the view port Firefox and IE will scroll it into view and then click it, whereas chrome just throws an ElementNotVisibleException.   
+Selenium Actions are known to behave differently across the various browsers. For example, if an element is not in the view port, Firefox and IE will scroll it into view and then click it, whereas chrome just throws an ElementNotVisibleException.   
 We have standardised the most troublesome actions for each of the browsers. And our ActionsFactory will return the correct implementation based on the borwserProfile you specify at the point of running the tests. ie `-DbrowserProfile=chrome`   
 
 ### waitUntil()
