@@ -2,4 +2,8 @@ Cinnamon's wrappers not only enhance the standard Selenium functionality, they a
 
 [A Basic Workflow](./a-basic-workflow)
 
+[Environment Profiles](./environment-profiles)
+
 [Page Objects](./Page-Object)
+
+[Running the tests](./running-the-tests)
