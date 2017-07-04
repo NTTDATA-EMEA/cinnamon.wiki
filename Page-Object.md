@@ -8,7 +8,7 @@ PageElements can be declared with Selenium's standard `@FindBy` annotations
 PageElement myElement;
 ```
 
-They can also use an external locator system
+Cinnamon also provides an external locator system
 
 ```
 @FindByKey("login-page.login-button")
