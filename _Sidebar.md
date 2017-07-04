@@ -2,8 +2,6 @@
 * [Getting Started](./Getting-Started)
      - [Prerequisites](./Prerequisites)
      - [Generate a Cinnammon templete project](./Creating-a-new-project)
-     - [Environment profiles](./Environment-Profiles)
-     - [Running the tests](./Running-the-tests)
 * [Using Cinnamon](./Using-Cinnamon)
      - [A Basic Workflow](./A-Basic-Workflow)
      - [Environment profiles](./Environment-Profiles)
