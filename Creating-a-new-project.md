@@ -32,3 +32,4 @@ eg. 2.0, 2.0.1, 1.3.1
 ***
 
 And that's all there is to it! The project should now be created in the current folder. You are now ready to [Start using Cinnamon](./using-cinnamon).
+Take a look at the [Basic workflow](./a-basic-workflow) to understand your new project
