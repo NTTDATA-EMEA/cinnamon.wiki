@@ -23,20 +23,20 @@ The following object identifiers or locators are supported _id, name, css, path_
 
   locator file entry:
 ```
-     name: 
-       home-page.my-header: 'header'
+  name: 
+    home-page.my-header: 'header'
 ```
 
 ### css:   
-  with the html:   
-     ```
+  with the html:    
+ ```
 <div class="header"></div>
 ```
 
   locator file entry: 
 ```
-     css:
-       home-page.my-header: '.header'
+  css:
+    home-page.my-header: '.header'
 ```
 
 ### xpath:   
