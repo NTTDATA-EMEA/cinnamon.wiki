@@ -3,46 +3,51 @@ Locator yaml files store the location of the web page elements to be used within
 The following object identifiers or locators are supported _id, name, css, path_, and should be used in that order of precedence whenever possible
 
 ## Examples:
-### id: 
-  with the html:
-     ```<h1 id="myHeader">Hello World!</h1>  ```
+### id:    
+  with the html:   
+ ```
+<h1 id="myHeader">Hello World!</h1>  
+```
 
-  locator file entry:
+  locator file entry:    
 ```
      id: 
        home-page.my-header: 'myHeader'
 ```
 
+### name:   
+  with the html:
+    ``` 
+<a name="header">Hello World!</a>
+ ```
 
-### name:
-     with the html:
-    ``` <a name="header">Hello World!</a> ```
-
-     locator file entry:
+  locator file entry:
 ```
      name: 
        home-page.my-header: 'header'
 ```
 
-### css:
-     with the html:
-     ```<div class="header"></div>```
+### css:   
+  with the html:   
+     ```
+<div class="header"></div>
+```
 
-     locator file entry: 
+  locator file entry: 
 ```
      css:
        home-page.my-header: '.header'
 ```
 
-### xpath:
-     with the html:
+### xpath:   
+  with the html:   
 ```
      <body>
        <div class="header"></div>
      </body>
 ```
 
-     locator file entry: 
+  locator file entry: 
 ```
      xpath:
        home-page.my-header: '/html/body/div[1]'
