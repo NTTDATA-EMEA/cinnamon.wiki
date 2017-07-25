@@ -4,42 +4,46 @@ The following object identifiers or locators are supported _id, name, css, path_
 
 ## Examples:
 ### id: 
->     with html:
->     <h1 id="myHeader">Hello World!</h1>  
->
->     locator file entry:
->
->     id: 
->       home-page.my-header: 'myHeader'
+     with the html:
+     ```<h1 id="myHeader">Hello World!</h1>  ```
 
+     locator file entry:
+```
+     id: 
+       home-page.my-header: 'myHeader'
+```
 
 
 ### name:
->     with html:
->     <a name="header">Hello World!</a> 
->
->     locator file entry:
->
->     name: 
->       home-page.my-header: 'header'
+     with the html:
+    ``` <a name="header">Hello World!</a> ```
+
+     locator file entry:
+```
+     name: 
+       home-page.my-header: 'header'
+```
 
 ### css:
->     with html:
->     <div class="header"></div>
->
->     locator file entry: 
->
->     css:
->       home-page.my-header: '.header'
+     with the html:
+     ```<div class="header"></div>```
+
+     locator file entry: 
+```
+     css:
+       home-page.my-header: '.header'
+```
 
 ### xpath:
->     with html:
->     <body>
->       <div class="header"></div>
->     </body>
->
->     locator file entry: 
->
->     xpath:
->       home-page.my-header: '/html/body/div[1]'
+     with the html:
+```
+     <body>
+       <div class="header"></div>
+     </body>
+```
 
+     locator file entry: 
+```
+     xpath:
+       home-page.my-header: '/html/body/div[1]'
+```
