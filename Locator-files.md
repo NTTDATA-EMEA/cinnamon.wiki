@@ -4,10 +4,10 @@ The following object identifiers or locators are supported _id, name, css, path_
 
 ## Examples:
 ### id: 
-     with the html:
+  with the html:
      ```<h1 id="myHeader">Hello World!</h1>  ```
 
-     locator file entry:
+  locator file entry:
 ```
      id: 
        home-page.my-header: 'myHeader'
