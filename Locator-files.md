@@ -15,9 +15,9 @@ The following object identifiers or locators are supported _id, name, css, path_
     home-page.my-header: 'myHeader'
 ```
 
-### name:   
-  with the html:
-    ``` 
+### name:    
+  with the html:    
+ ``` 
 <a name="header">Hello World!</a>
  ```
 
