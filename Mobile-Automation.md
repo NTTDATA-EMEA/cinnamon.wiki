@@ -8,6 +8,7 @@ android emulator is running on the target machine
 appium server is running on the target machine
 
 User needs to add a profile into the webdriver.conf file. It should look like:
+
   `appium-android {
     automationName: Appium
     platformVersion: 8.0
