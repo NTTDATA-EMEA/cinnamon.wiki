@@ -8,16 +8,16 @@ android emulator is running on the target machine
 appium server is running on the target machine
 
 User needs to add a profile into the webdriver.conf file. It should look like:
-  `appium-android {`
-    `automationName: Appium`
-    `platformVersion: 8.0`
-    `deviceName: emulator-5554`
-    `browserName : chrome`
-    `appiumVersion: 1.6.5`
-    `platformName: Android`
-    `browserType: Android`
-    `driverExtras:  { "args": ["--no-first-run"] }`
- ` }`
+  `appium-android {
+    automationName: Appium
+    platformVersion: 8.0
+    deviceName: emulator-5554
+    browserName : chrome
+    appiumVersion: 1.6.5
+    platformName: Android
+    browserType: Android
+    driverExtras:  { "args": ["--no-first-run"] }
+  }`
 
 After this user has to run the tests with newly added profil:
 `mvn clean install -Denv=default -DbrowserProfile=appium-android`
