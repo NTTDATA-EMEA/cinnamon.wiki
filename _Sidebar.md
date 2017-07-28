@@ -7,3 +7,5 @@
      - [Environment profiles](./Environment-Profiles)
      - [Page Object](./Page-Object)
      - [Running the tests](./Running-the-tests)
+* [Cinnamon Continued...](./Cinnamon-continued)
+     - [Mobile Automation](./Mobile-Automation)
