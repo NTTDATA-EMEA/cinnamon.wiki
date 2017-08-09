@@ -8,6 +8,7 @@ Prerequisites:
 * appium server is running on the target machine
 
 User needs to add a dependecy into the pom.xml in the test suite:
+
        `<dependency>
             <groupId>io.magentys</groupId>
             <artifactId>cinnamon-vendor-support</artifactId>
