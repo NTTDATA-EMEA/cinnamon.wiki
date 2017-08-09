@@ -7,20 +7,6 @@ Prerequisites:
 * android emulator is running on the target machine
 * appium server is running on the target machine
 
-User needs to add a dependecy into the pom.xml in the test suite:
-
-       `<dependency>
-            <groupId>io.magentys</groupId>
-            <artifactId>cinnamon-vendor-support</artifactId>
-            <version>${cinnamon.version}</version>
-        </dependency>
-
-        <dependency>
-            <groupId>io.magentys</groupId>
-            <artifactId>cinnamon-vendor-perfecto</artifactId>
-            <version>${cinnamon.version}</version>
-        </dependency>`
-
 User needs to add a profile into the webdriver.conf file. It should look like:
 
   `appium-android {
