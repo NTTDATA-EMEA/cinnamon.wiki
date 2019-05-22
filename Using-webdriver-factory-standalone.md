@@ -1,7 +1,7 @@
 You may use the webdriver factory in isolation, however is not required if `cinnamon-webdriver` has already been added as a dependency: 
 ```
 <dependency>
-    <groupId>io.magentys</groupId>
+    <groupId>com.nttdata</groupId>
     <artifactId>cinnamon-webdriver-factory</artifactId>
     <version>0.0.2</version>
 </dependency>
