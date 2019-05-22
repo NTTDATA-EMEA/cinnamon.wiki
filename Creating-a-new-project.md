@@ -7,7 +7,7 @@ To create a project:
 
 1. Switch to a folder where you want to create the new project and run:    
 ```
-mvn archetype:generate -DarchetypeGroupId=io.magentys -DarchetypeArtifactId=cinnamon-archetype
+mvn archetype:generate -DarchetypeGroupId=com.nttdata -DarchetypeArtifactId=cinnamon-archetype
 ```  
 
 2. Follow the prompts, entering the archetype property values:
