@@ -12,7 +12,7 @@ And utilises internally :
 * **cinnamon-webdriver-factory**
 * **cinnamon-vendor-support**
 
-It provides an archetype for [creating a project](https://github.com/MagenTys/cinnamon/wiki/Creating-a-new-project)
+It provides an archetype for [creating a project](https://github.com/NTTDATA-UK/cinnamon/wiki/Creating-a-new-project)
 
 Our acceptance tests provide some examples and can be found under **cinnamon-acceptance-test**
 
