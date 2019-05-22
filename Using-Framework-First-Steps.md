@@ -11,7 +11,7 @@ mvn -version
 Navigate to a code directory on your machine that you wish to place your test suite.  It does not and should not need to be under the main code path.  
 
 ```
-mvn archetype:generate -DarchetypeGroupId=io.magentys -DarchetypeArtifactId=cinnamon-archetype
+mvn archetype:generate -DarchetypeGroupId=com.nttdata -DarchetypeArtifactId=cinnamon-archetype
 ```
 
 You will be prompted for a groupId, artifactId, version and package.  Use similar values to the examples below.
