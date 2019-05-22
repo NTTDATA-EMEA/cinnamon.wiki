@@ -10,7 +10,7 @@ mvn -version
 
 Then you'll need to clone the repo into the path you'd like to work from. 
 ```
-git clone https://github.com/MagenTys/cinnamon.git
+git clone https://github.com/NTTDATA-UK/cinnamon.git
 ```
 
 Once completed you can get immediately to compiling the code to verify your system configuration.
