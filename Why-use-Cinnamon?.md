@@ -29,6 +29,6 @@ Cinnamon’s PageElements enhance Selenium’s WebElements. Providing our powerf
 While UI testing is important, we are big advocates of the testing pyramid and testing at the service layer. This is why we have provided support for Restful API testing.
 
 ### Developed by Industry Leaders
-Cinnamon is developed and used by MagenTys - Experts and leaders in test automation and BDD, worldwide. If anyone knows what makes a great automation framework, its us! 
+Cinnamon is developed and used by NTT DATA - Experts and leaders in test automation and BDD, worldwide. If anyone knows what makes a great automation framework, it's us! 
 
-Visit our website for more info -  https://magentys.io/
+Visit our website for more info -  [NTT DATA](https://uk.nttdata.com/)
