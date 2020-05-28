@@ -9,8 +9,7 @@ The archetype currently creates a project that comprises our cucumber-jvm and we
 ```
 mvn archetype:generate -DarchetypeGroupId=io.magentys -DarchetypeArtifactId=cinnamon-archetype
 ```    
-     
-     
+&nbsp;     
 :two: **Follow the prompts, entering the archetype property values:**
 
 * Define value for property 'groupId': : eg. `com.nttdata`
