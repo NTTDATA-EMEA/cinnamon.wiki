@@ -1,7 +1,9 @@
 With Cinnamon we have tried to make it as simple as possible to get you automating within minutes. Follow the instructions on this page to generate a Cinnamon template project with examples included. 
 
 ## Using the Maven archetype to create a new project template
-The archetype currently creates a project that comprises our cucumber-jvm and webdriver modules. There are plans to provide other archetypes to fit your specific needs. Please let us know what they are.
+The archetype currently creates a project that comprises our cucumber-jvm and webdriver modules. There are plans to provide other archetypes to fit your specific needs. Please let us know what they are.  
+
+Along with all needed references the project will be created with a basic structure fit for a BDD approach - features, steps, hooks, guice, etc.  
 
 ### Create a new project
 
@@ -28,7 +30,7 @@ eg. maven, commons-math
 eg. 2.0, 2.0.1, 1.3.1
 
 * Define value for property 'package': : eg. `com.nttdata`
-  > **package** TO BE COMPLETED
+  > **package** As mentioned above, when a project is created from archetypes a basic structure fit for BDD approach is created. The package that will be specified will be the base/root package under which all other packages will be created (they follow Java naming & conventions)
 
 * Confirm properties configuration: eg. `Y`
 
