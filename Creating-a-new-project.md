@@ -5,12 +5,12 @@ The archetype currently creates a project that comprises our cucumber-jvm and we
 
 ### Create a new project
 
-:one: Switch to a folder where you want to create the new project and run:    
+:one: **Switch to a folder where you want to create the new project and run:**
 ```
 mvn archetype:generate -DarchetypeGroupId=io.magentys -DarchetypeArtifactId=cinnamon-archetype
 ```  
 
-2. Follow the prompts, entering the archetype property values:
+:two: **Follow the prompts, entering the archetype property values:**
 
 * Define value for property 'groupId': : eg. `com.nttdata`
 
