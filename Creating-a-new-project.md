@@ -11,6 +11,7 @@ mvn archetype:generate -DarchetypeGroupId=io.magentys -DarchetypeArtifactId=cinn
 ```  
 
 
+
 :two: **Follow the prompts, entering the archetype property values:**
 
 * Define value for property 'groupId': : eg. `com.nttdata`
