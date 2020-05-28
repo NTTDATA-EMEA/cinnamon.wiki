@@ -10,7 +10,9 @@ When you build your tests for the first time, Cinnamon will pull the latest driv
 
 *for example  
 `mvn clean install -DbrowserProfile=chrome`
+
 or  
+
 `mvn clean install -DbrowserProfile=firefox`
 
 
