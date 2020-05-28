@@ -7,16 +7,16 @@ To create a project:
 
 1. Switch to a folder where you want to create the new project and run:    
 ```
-mvn archetype:generate -DarchetypeGroupId=io.magentys -DarchetypeArtifactId=cinnamon-archetype
+mvn archetype:generate -DarchetypeGroupId=com.nttdata -DarchetypeArtifactId=cinnamon-archetype
 ```  
 
 2. Follow the prompts, entering the archetype property values:
 
-* Define value for property 'groupId': : eg. `com.acme`
+* Define value for property 'groupId': : eg. `com.nttdata`
 
   >**groupId** will identify your project uniquely across all projects, so we need to enforce a naming schema. It has to follow the package name rules, meaning it has to be at least as a domain name you control, and you can create as many subgroups as you want. eg. org.apache.maven, org.apache.commons. A good way to determine the granularity of the groupId is to use the project structure. That is, if the current project is a multiple module project, it should append a new identifier to the parent's groupId. eg. org.apache.maven, org.apache.maven.plugins, org.apache.maven.reporting
 
-* Define value for property 'artifactId': : eg. `acme-acceptance-tests`
+* Define value for property 'artifactId': : eg. `acceptance-tests`
 
   >**artifactId** is the name of the jar without version. If you created it then you can choose whatever name you want with lowercase letters and no strange symbols. If it's a third party jar you have to take the name of the jar as it's distributed.
 eg. maven, commons-math
@@ -27,7 +27,7 @@ eg. maven, commons-math
   >**version** if you distribute it then you can choose any typical version with numbers and dots (1.0, 1.1, 1.0.1, ...). Don't use dates as they are usually associated with SNAPSHOT (nightly) builds. If it's a third party artifact, you have to use their version number whatever it is, and as strange as it can look.
 eg. 2.0, 2.0.1, 1.3.1
 
-* Define value for property 'package': : eg. `com.acme`
+* Define value for property 'package': : eg. `com.nttdata`
   > **package** TO BE COMPLETED
 
 * Confirm properties configuration: eg. `Y`
