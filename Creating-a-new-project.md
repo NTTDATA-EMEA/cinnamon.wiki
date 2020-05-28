@@ -5,7 +5,7 @@ The archetype currently creates a project that comprises our cucumber-jvm and we
 
 ### Create a new project
 
-1️⃣  Switch to a folder where you want to create the new project and run:    
+:one: Switch to a folder where you want to create the new project and run:    
 ```
 mvn archetype:generate -DarchetypeGroupId=io.magentys -DarchetypeArtifactId=cinnamon-archetype
 ```  
