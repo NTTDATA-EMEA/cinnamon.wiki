@@ -3,7 +3,7 @@ With Cinnamon we have tried to make it as simple as possible to get you automati
 ## Using the Maven archetype to create a new project template
 The archetype currently creates a project that comprises our cucumber-jvm and webdriver modules. There are plans to provide other archetypes to fit your specific needs. Please let us know what they are.
 
-To create a project:  
+### Create a new project
 
 1. Switch to a folder where you want to create the new project and run:    
 ```
