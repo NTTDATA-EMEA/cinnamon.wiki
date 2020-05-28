@@ -36,7 +36,7 @@ eg. 2.0, 2.0.1, 1.3.1
 
 ***
 
-** :heavy_check_mark: And that's all there is to it!**  
+:heavy_check_mark: **And that's all there is to it!**  
 
 The project should now be created in the current folder. You are now ready to [Start using Cinnamon](./using-cinnamon).   
 
