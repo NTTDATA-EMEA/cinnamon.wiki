@@ -11,4 +11,4 @@
 * [Cinnamon Continued...](./Cinnamon-continued)
      - [Mobile Automation](./Mobile-Automation)
 * [Updates](./updates)
-     - [Migrating from 0.1.3](./migrating-from-013)
+     - [Migrating from 0.1.3](./Migrating-from-0.1.3)
