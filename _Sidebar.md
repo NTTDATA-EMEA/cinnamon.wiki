@@ -1,4 +1,5 @@
-* [Why Use Cinnamon?](./Why-use-Cinnamon%3F)
+* [What is Cinnamon?](./What-is-Cinnamon%3F)
+* [Why use Cinnamon?](./Why-use-Cinnamon%3F)
 * [Getting Started](./Getting-Started)
      - [Prerequisites](./Prerequisites)
      - [Generate a Cinnammon templete project](./Creating-a-new-project)
