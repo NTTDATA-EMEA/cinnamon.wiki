@@ -1,1 +1,1 @@
-* [Migrating from 0.1.3]()
+* [Migrating from 0.1.3](https://github.com/NTTDATA-EMEA/cinnamon/wiki/Migrating-from-0.1.3)
